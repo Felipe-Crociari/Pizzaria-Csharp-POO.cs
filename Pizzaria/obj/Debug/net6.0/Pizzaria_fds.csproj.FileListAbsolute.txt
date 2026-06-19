@@ -1,0 +1,15 @@
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\bin\Debug\net6.0\Pizzaria_fds.exe
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\bin\Debug\net6.0\Pizzaria_fds.deps.json
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\bin\Debug\net6.0\Pizzaria_fds.runtimeconfig.json
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\bin\Debug\net6.0\Pizzaria_fds.dll
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\bin\Debug\net6.0\Pizzaria_fds.pdb
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.csproj.AssemblyReference.cache
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.AssemblyInfoInputs.cache
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.AssemblyInfo.cs
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.csproj.CoreCompileInputs.cache
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.dll
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\refint\Pizzaria_fds.dll
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.pdb
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\Pizzaria_fds.genruntimeconfig.cache
+C:\Users\etec\source\repos\Pizzaria_fds\Pizzaria_fds\obj\Debug\net6.0\ref\Pizzaria_fds.dll
